@@ -49,10 +49,10 @@ npm start
 ```
 ### 📝 Uso de la aplicación
 
-➕ Haz clic en "Nueva Tarea" para agregar tareas.
-✏️ Edita o elimina tareas desde la lista.
-🔄 Usa los filtros para ver tareas por estado o responsable.
-📈 Visualiza el gráfico de tareas para analizar el progreso del equipo.
+- ➕ Haz clic en "Nueva Tarea" para agregar tareas.
+- ✏️ Edita o elimina tareas desde la lista.
+- 🔄 Usa los filtros para ver tareas por estado o responsable.
+- 📈 Visualiza el gráfico de tareas para analizar el progreso del equipo.
 
 ### 🎨 Personalización y mejoras
 
