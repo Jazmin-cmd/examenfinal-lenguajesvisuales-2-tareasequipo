@@ -61,9 +61,4 @@ Agrega validaciones en los formularios para mayor control de datos.
 Se puede usar localStorage para persistencia sin JSON Server.
 Considera agregar gráficos adicionales (barras, líneas) o estadísticas avanzadas.
 
-### ✅ Contribuciones
-
-Si quieres mejorar la app, puedes:
-Añadir más filtros y estadísticas.
-Mejorar la UI con animaciones o transiciones.
-Integrar autenticación de usuarios.
+Proyecto con fines academicos. Autor: Jazmín Zorrilla
