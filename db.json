@@ -1,0 +1,34 @@
+{
+  "tareas": [
+    {
+      "id": "1",
+      "titulo": "Diseñar UI",
+      "estado": "Pendiente",
+      "responsable": "Ana"
+    },
+    {
+      "id": "2",
+      "titulo": "Backend API",
+      "estado": "En Progreso",
+      "responsable": "Juan"
+    },
+    {
+      "id": "3",
+      "titulo": "Pruebas",
+      "estado": "Completada",
+      "responsable": "Ana"
+    },
+    {
+      "id": 1765758229711,
+      "titulo": "Facturación",
+      "estado": "Pendiente",
+      "responsable": "Cynthia"
+    },
+    {
+      "id": 1765758257416,
+      "titulo": "Desarrollar API",
+      "estado": "Pendiente",
+      "responsable": "Jazmin"
+    }
+  ]
+}
