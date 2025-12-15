@@ -61,4 +61,10 @@ Agrega validaciones en los formularios para mayor control de datos.
 Se puede usar localStorage para persistencia sin JSON Server.
 Considera agregar gráficos adicionales (barras, líneas) o estadísticas avanzadas.
 
-Proyecto con fines academicos. Autor: Jazmín Zorrilla
+### Proyecto con fines academicos. 
+### Autor: Jazmín Zorrilla
+
+### ✅ Cambios clave:  
+- Separé claramente los pasos de **JSON Server** y **React** para que sea más fácil de seguir.  
+- Corregí el bloque de JSON para que se vea como código válido.  
+- Quité las instrucciones mezcladas de ejecución dentro de un mismo bloque.  
